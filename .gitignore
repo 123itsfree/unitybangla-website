@@ -1,0 +1,18 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Backups
+*.bak
+*.bak.*
+
+# Dev tooling artifacts
+.opencode/
+.bridge-token
+node_modules/
+
+# Local env
+.env
+.env.local
